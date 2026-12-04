@@ -33,9 +33,8 @@ struct FenwickTree {
 
   // Builds the tree from an array a with size tree_n.
   // Time complexity: O(n).
-  template<typename A>
-  void Build(const A& a) {
-    assert(int(a.size()) == tree_n);
+  void Build(const vector<T>& a) {
+    assert((int)a.size() == tree_n);
     tree_sum = T();
     for (int i = 1; i <= tree_n; i++) {
       tree[i] = a[i - 1];

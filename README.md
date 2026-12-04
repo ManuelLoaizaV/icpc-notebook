@@ -1,17 +1,32 @@
-# ACM ICPC NoCsNoFun notebook
+# ICPC notebook
 
-This repository hosts PUCP's ICPC team reference document.
-It consists of copy-pasteable C++ code for ICPC-style programming competitions.
+My library reference for competitive programming.
+It consists of copy-pasteable generic and clean C++ code
+for contests like ICPC, IEEExtreme or Codeforces.
 
-## Team
+## Contents
 
-* NoCsNoFun
+I am currently refactoring the entire codebase.
+The list below is what I have refactored so far.
 
-## Members
+### Data structures
+- [Disjoint-sets](src/data_structures/disjoint_sets.cpp)
+- [Fenwick tree](src/data_structures/fenwick_tree.cpp)
+- [Sparse table](src/data_structures/sparse_table.cpp)
 
-* Guillermo Enrique Junchaya Heredia (Byakko)
-* Jemisson Daniel Coronel Baldeón (cohr314)
-* Manuel Alejandro Loaiza Vasquez (ManuelLoaiza)
+### Graphs
+- [Bipartite graph](src/graphs/bipartite.cpp)
+
+### Linear algebra
+- [Matrix](src/linear_algebra/matrix.cpp)
+
+### Miscellaneous
+- [Closest smaller element](src/miscellaneous/closest_left_right.cpp)
+- [Discretization](src/miscellaneous/discretization.cpp)
+
+### Number theory
+- [Modular arithmetic](src/number_theory/mint.cpp)
+- [Prime factorization](src/number_theory/prime_factorization.cpp)
 
 # Setup (optional)
 

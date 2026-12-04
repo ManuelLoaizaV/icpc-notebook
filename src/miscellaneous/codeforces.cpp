@@ -9,8 +9,8 @@
 
 using namespace std;
 
-typedef long long Long;
-typedef long double Double;
+using Long = long long;
+using Double = long double;
 
 const Double PI = acos(-1);
 const Double EPS = 1e-9;
